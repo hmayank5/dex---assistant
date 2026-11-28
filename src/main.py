@@ -1033,7 +1033,7 @@ Do not select a similar-looking element when the requested one is unclear.
 
             return self.desktop_controller.scroll(
                 direction,
-                3
+                15
             )
 
         # KEYBOARD
